@@ -280,7 +280,7 @@ body.light .btn-theme:hover {
     width: 230px;
     height: 230px;
 }
-.hero-icon-container {
+.hero-icon-container, .hero-img-visual {
     width: 100%;
     height: 100%;
     border-radius: 50%;
@@ -291,10 +291,15 @@ body.light .btn-theme:hover {
     border: 4px solid var(--border-color);
     box-shadow: var(--shadow-main);
     transition: var(--transition-smooth);
+}
+.hero-icon-container {
     font-size: 5.5rem;
     color: var(--gold-royal);
 }
-.hero-visual:hover .hero-icon-container {
+.hero-img-visual {
+    object-fit: cover;
+}
+.hero-visual:hover .hero-icon-container, .hero-visual:hover .hero-img-visual {
     transform: scale(1.05) rotate(-5deg);
     border-color: var(--primary);
 }
