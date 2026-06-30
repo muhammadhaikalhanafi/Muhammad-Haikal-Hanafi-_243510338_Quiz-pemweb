@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khazanah Melayu - Portofolio Kebudayaan Melayu Riau & Kepri</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Eksplorasi khazanah kebudayaan Melayu yang kaya akan nilai sejarah, kuliner tradisional (Bolu Kemojo, Roti Jala, Asam Pedas), pakaian adat (Baju Kurung, Cekak Musang), kesenian daerah Riau, dan arsitektur Selaso Jatuh Kembar.">
+    <meta name="keywords" content="budaya melayu, portofolio melayu, riau, kepulauan riau, kuliner melayu, baju kurung, tanjak, roti jala, bolu kemojo, rumah selaso jatuh kembar">
+    <meta name="author" content="Ical">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark"> <!-- Dark mode by default for royal aesthetics -->
+
+    <!-- Ambient Glowing Blobs -->
+    <div class="blob blob-gold"></div>
+    <div class="blob blob-green"></div>
+    <div class="blob blob-red"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="main-nav">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo" id="logo-link">
+                <i class="fa-solid fa-crown"></i><span>KhazanahMelayu</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero"><i class="fa-solid fa-house"></i> Beranda</a></li>
+                <li><a href="#showcase"><i class="fa-solid fa-book-open"></i> Galeri Budaya</a></li>
+                <li><a href="#kuis"><i class="fa-solid fa-gamepad"></i> Kuis Budaya</a></li>
+                <li><a href="#studi-check"><i class="fa-solid fa-list-check"></i> Rencana Studi</a></li>
+                <li><a href="#guestbook"><i class="fa-solid fa-pen-nib"></i> Buku Tamu</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="btn-theme" title="Ubah Tema Terang/Gelap">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+        
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="hero-card glass">
+                <div class="hero-visual">
+                    <div class="hero-icon-container">
+                        <i class="fa-solid fa-mosque"></i>
+                    </div>
+                    <span class="pulse-badge"></span>
+                </div>
+                <div class="hero-text">
+                    <span class="hero-welcome">Khazanah Seni & Tradisi Melayu</span>
+                    <h1 style="display:none;">Portofolio Kebudayaan Melayu - Khazanah Riau & Kepulauan Riau</h1> <!-- Hidden H1 for SEO compliance -->
+                    <h2>Panggung Warisan Melayu</h2>
+                    <p class="hero-tagline">Takkan Melayu Hilang di Bumi, Memelihara Tradisi Menjaga Identitas Nusantara</p>
+                    <p class="hero-desc">Selamat datang di Khazanah Melayu. Sebuah gerbang digital interaktif untuk mengeksplorasi kekayaan adat istiadat, keindahan busana tradisional yang bersahaja, cita rasa kuliner legendaris yang kaya rempah, keluhuran nilai arsitektur, hingga alunan instrumen seni budaya khas Riau dan Kepulauan Riau.</p>
+                    <div class="hero-buttons">
+                        <a href="#showcase" class="btn-primary">Mulai Penjelajahan <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#kuis" class="btn-secondary">Uji Pengetahuan</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPLORE, FILTER & SEARCH CONTROLS -->
+        <div class="explore-controls">
+            <div class="search-box-wrapper">
+                <input type="text" id="culture-search" class="search-input" placeholder="Cari kebudayaan Melayu (contoh: Bolu)...">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            
+            <div class="filter-section">
+                <button class="filter-btn active" data-filter="all">Semua Warisan</button>
+                <button class="filter-btn" data-filter="Makanan">Makanan Tradisional</button>
+                <button class="filter-btn" data-filter="Pakaian">Pakaian Adat</button>
+                <button class="filter-btn" data-filter="Arsitektur">Arsitektur</button>
+                <button class="filter-btn" data-filter="Kesenian">Seni & Musik</button>
+            </div>
+        </div>
+
+        <!-- SHOWCASE GALERI BUDAYA -->
+        <section id="showcase" class="showcase-wrapper glass">
+            <div class="section-header">
+                <h3 class="section-title"><i class="fa-solid fa-gem"></i> Galeri Warisan Kultural</h3>
+                <p class="section-subtitle">Daftar kekayaan kultural Melayu terpopuler. Klik kartu untuk membaca sejarah dan makna adat lengkap.</p>
+            </div>
+            
+            <!-- Cards Grid will be populated by JS, but we also write structured fallbacks inside JS -->
+            <div class="budaya-grid" id="culture-grid">
+                <!-- Cards will render here dynamically -->
+            </div>
+        </section>
+
+        <!-- KUIS INTERAKTIF SECTION -->
+        <section id="kuis" class="quiz-section glass">
+            <div class="section-header">
+                <h3 class="section-title"><i class="fa-solid fa-gamepad"></i> Kuis Budaya Melayu</h3>
+                <p class="section-subtitle">Uji seberapa dalam pengetahuan Anda mengenai adat istiadat, pakaian, makanan, dan sejarah tanah Melayu.</p>
+            </div>
+            
+            <div class="quiz-container" id="quiz-container">
+                <!-- Start View -->
+                <div id="quiz-start-view">
+                    <i class="fa-solid fa-graduation-cap" style="font-size: 4rem; color: var(--primary); margin-bottom: 20px;"></i>
+                    <h4 style="font-size: 1.4rem; font-weight: 700; margin-bottom: 12px;">Mari Uji Wawasan Anda!</h4>
+                    <p style="color: var(--text-secondary); margin-bottom: 24px; max-width: 500px; margin-left: auto; margin-right: auto;">
+                        Kuis terdiri dari beberapa pertanyaan seputar kebudayaan Melayu Riau dan Kepri. Dapatkan nilai sempurna dan jadilah penjaga warisan budaya!
+                    </p>
+                    <button class="btn-primary" onclick="startQuiz()">Mulai Kuis Sekarang <i class="fa-solid fa-play"></i></button>
+                </div>
+
+                <!-- Play View (Hidden initially) -->
+                <div id="quiz-play-view" style="display: none;">
+                    <div class="quiz-question-number" id="quiz-q-num">Pertanyaan 1 dari 5</div>
+                    <div class="quiz-question-text" id="quiz-q-text">Teks Pertanyaan Kuis</div>
+                    <div class="quiz-options" id="quiz-options-container">
+                        <!-- Options generated dynamically -->
+                    </div>
+                    <div class="quiz-feedback" id="quiz-feedback"></div>
+                    <button class="btn-primary" id="quiz-next-btn" style="display: none;" onclick="nextQuestion()">Pertanyaan Selanjutnya <i class="fa-solid fa-chevron-right"></i></button>
+                    <div class="quiz-progress-bar">
+                        <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+                    </div>
+                </div>
+
+                <!-- Result View (Hidden initially) -->
+                <div id="quiz-result-view" style="display: none;">
+                    <i class="fa-solid fa-trophy" style="font-size: 4rem; color: var(--gold-royal); margin-bottom: 15px;"></i>
+                    <h4 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 8px;">Kuis Selesai!</h4>
+                    <p style="color: var(--text-secondary); margin-bottom: 10px;">Nilai Akhir Anda:</p>
+                    <div class="quiz-score-display" id="quiz-score-display">0 / 100</div>
+                    <p id="quiz-evaluation-msg" style="margin-bottom: 25px; font-weight: 600; color: var(--primary);"></p>
+                    <button class="btn-secondary" onclick="restartQuiz()"><i class="fa-solid fa-rotate-right"></i> Coba Kuis Lagi</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPLIT SECTIONS: TODO & GUESTBOOK -->
+        <div class="split-sections">
+            
+            <!-- Rencana Studi (Checklist) -->
+            <section id="studi-check" class="split-card glass">
+                <h3 class="section-title"><i class="fa-solid fa-list-check"></i> Rencana Studi Budaya</h3>
+                <p class="section-subtitle">Tuliskan destinasi budaya, resep kuliner, atau buku sejarah Melayu yang ingin Anda pelajari berikutnya.</p>
+                
+                <form id="todo-form" class="todo-input-group" onsubmit="addTodoItem(event)">
+                    <input type="text" id="todo-input" class="todo-input" placeholder="Tulis tugas baru (misal: Pelajari cara memotong songket)..." required>
+                    <button type="submit" class="btn-action"><i class="fa-solid fa-plus"></i></button>
+                </form>
+                
+                <ul class="todo-list" id="todo-list-el">
+                    <!-- Todo items populated dynamically -->
+                </ul>
+            </section>
+
+            <!-- Buku Tamu (Guestbook) -->
+            <section id="guestbook" class="split-card glass">
+                <h3 class="section-title"><i class="fa-solid fa-pen-nib"></i> Buku Tamu Khazanah</h3>
+                <p class="section-subtitle">Bagikan pesan, saran, atau pendapat Anda mengenai keindahan warisan budaya Melayu Riau & Kepri.</p>
+                
+                <form id="guestbook-form" class="guestbook-form" onsubmit="submitGuestbook(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="visitor-name">Nama Lengkap</label>
+                            <input type="text" id="visitor-name" placeholder="Nama Anda..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="visitor-email">Email</label>
+                            <input type="email" id="visitor-email" placeholder="email@contoh.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="visitor-msg">Pesan / Kesan</label>
+                        <textarea id="visitor-msg" rows="3" placeholder="Tuliskan apresiasi atau tanggapan Anda..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Kirim Tanggapan <i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+
+                <div class="messages-container" id="guestbook-messages">
+                    <!-- Guestbook messages populated dynamically -->
+                </div>
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <p>&copy; 2026 Khazanah Warisan Budaya Melayu Riau & Kepri. Dipersembahkan oleh Ical.</p>
+    </footer>
+
+    <!-- INTERACTIVE DETAIL MODAL -->
+    <div id="detail-modal" class="modal-wrapper">
+        <div class="modal-content glass">
+            <div class="modal-header">
+                <h4 id="modal-title">Nama Warisan Budaya</h4>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <img id="modal-img" src="" alt="" class="modal-img-large">
+                <div class="modal-meta-grid">
+                    <div class="meta-item">
+                        <span class="meta-label">Kategori</span>
+                        <span class="meta-val" id="modal-category">Makanan</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Asal Daerah</span>
+                        <span class="meta-val" id="modal-origin">Riau</span>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="modal-desc-heading">Pengenalan Singkat</h5>
+                    <p class="modal-desc-text" id="modal-desc">Deskripsi singkat warisan budaya.</p>
+                </div>
+                <div>
+                    <h5 class="modal-desc-heading">Sejarah, Fungsi, & Filosofi Adat</h5>
+                    <p class="modal-detail-text" id="modal-detail-info">Sejarah mendalam, bahan pembuatan, kegunaan dalam upacara adat, atau makna filosofis yang terkandung di dalamnya.</p>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn-primary" onclick="closeModal()">Tutup Penjelajahan</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
